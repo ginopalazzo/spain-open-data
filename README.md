@@ -83,6 +83,7 @@ Data type / Tipos de datos:
 - :umbrella: [AEMET Open Data](http://www.aemet.es/es/datos_abiertos): Weather data and statistics
 - :floppy_disk: [alergia.ai Open Pollen Data](https://alergia.ai/datos): Daily pollen counts by species for 57 Spanish cities (from the official aerobiology networks), plus air quality and UV; daily CSV and public API, CC BY 4.0
 - :floppy_disk: [Plazos de extranjería](https://github.com/luisdues/plazos-extranjeria-es): Official 2026 non-working days for the State, the 17 autonomous communities, Ceuta and Melilla (from the BOE), plus the maximum decision time and administrative silence rule of 32 immigration procedures; JSON and CSV, MIT, DOI 10.5281/zenodo.22696991
+- :floppy_disk: [Plazas de bombero sin convocar](https://ojodefuego.com/lo-que-viene): Firefighter posts approved in public employment offers (OEP) of Spanish city councils, provincial councils, consortia and regions that have not been called yet, with the official gazette of each offer and its expiry date; CSV and JSON regenerated weekly, CC BY 4.0, DOI 10.5281/zenodo.24542843
 
 ## Andalucía
 - :floppy_disk: [Datos abiertos de la Junta de Andalucía](http://www.juntadeandalucia.es/datosabiertos/portal.html)
