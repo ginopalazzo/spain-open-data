@@ -79,10 +79,13 @@ Data type / Tipos de datos:
 
 ### Data
 - :floppy_disk: [Datos Abiertos del Gobierno de España](http://datos.gob.es/)
+- :floppy_disk: [SubvencionesBDNS](https://subvencionesbdns.com/): Subvenciones concedidas por las administraciones españolas (Base de Datos Nacional de Subvenciones), buscables por empresa, NIF, órgano y comunidad autónoma; actualizadas a diario y con enlace al boletín oficial de cada concesión
 - :umbrella: [AEMET Open Data](http://www.aemet.es/es/datos_abiertos): Weather data and statistics
 - :floppy_disk: [alergia.ai Open Pollen Data](https://alergia.ai/datos): Daily pollen counts by species for 57 Spanish cities (from the official aerobiology networks), plus air quality and UV; daily CSV and public API, CC BY 4.0
 - :floppy_disk: [Plazos de extranjería](https://github.com/luisdues/plazos-extranjeria-es): Official 2026 non-working days for the State, the 17 autonomous communities, Ceuta and Melilla (from the BOE), plus the maximum decision time and administrative silence rule of 32 immigration procedures; JSON and CSV, MIT, DOI 10.5281/zenodo.22696991
 - :floppy_disk: [Becas y ayudas al alquiler de España (RutaTrámite)](https://rutatramite.com/recursos): 22 verified scholarship and rental-aid calls with territory, stage, official source and review date; JSON and CSV, open dataset license published on the site
+- :floppy_disk: [Plazas de bombero sin convocar](https://ojodefuego.com/lo-que-viene): Firefighter posts approved in public employment offers (OEP) of Spanish city councils, provincial councils, consortia and regions that have not been called yet, with the official gazette of each offer and its expiry date; CSV and JSON regenerated weekly, CC BY 4.0, DOI 10.5281/zenodo.24542843
+- :floppy_disk: [AyudasPilot · datos abiertos de subvenciones](https://github.com/jmcodero/ayudaspilot-datos): Series mensuales en CSV de convocatorias (por ámbito, comunidad autónoma y procedimiento, con las del MRR / Next Generation EU) y de concesiones (por instrumento), más rankings anuales de órganos concedentes y empresas beneficiarias, agregados de la Base de Datos Nacional de Subvenciones (BDNS) por [AyudasPilot](https://ayudaspilot.com); actualización mensual, DOI en Zenodo 10.5281/zenodo.25557911 y licencia CC BY 4.0
 
 ## Andalucía
 - :floppy_disk: [Datos abiertos de la Junta de Andalucía](http://www.juntadeandalucia.es/datosabiertos/portal.html)
