@@ -89,6 +89,7 @@ Data type / Tipos de datos:
 
 ## Andalucía
 - :floppy_disk: [Datos abiertos de la Junta de Andalucía](http://www.juntadeandalucia.es/datosabiertos/portal.html)
+- :floppy_disk: [Mapa de Pesca · sitios de pesca continental de Andalucía](https://mapadepesca.es/datos-abiertos): CSV con los embalses, ríos y canales de pesca de las ocho provincias andaluzas (provincia, municipio, coordenadas WGS84 de referencia, capacidad del Boletín Hidrológico del MITECO cuando está disponible y si cada agua está en el área delimitada del black bass según el BOJA); se genera en el momento desde la propia guía, licencia CC BY 4.0
 - :bus: [Red de Consorcios de Transporte de Andalucía](api.ctan.es)
 
 ### Almería
